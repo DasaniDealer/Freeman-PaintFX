@@ -14,7 +14,6 @@ import java.util.Map;
 
 public class TabFeature {
     private static int tabCount = 0;
-    private static Timeline tabTimeline;
 
     public static boolean enableAutosave = false;
 
